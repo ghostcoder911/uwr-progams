@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UWR - Training & Development Programs</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>UWR</h2>
+                <span class="tagline">Unique World Robotics</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#domains">Domains</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Transform Your Future">Transform Your Future</h1>
+                <p class="hero-subtitle">Industry-Leading Training Programs in Robotics, Embedded Systems, AI/ML & Advanced Technologies</p>
+                <div class="hero-buttons">
+                    <a href="#programs" class="btn btn-primary">Explore Programs</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Institutions Trained</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10,000+</h3>
+                        <p>Students Empowered</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100+</h3>
+                        <p>Expert Sessions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Our Programs</h2>
+                <p>Empowering institutions with cutting-edge technology training and development programs</p>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="icon">🎯</div>
+                    <h3>Mission-Driven</h3>
+                    <p>Bridging the gap between academic learning and industry requirements through hands-on, practical training programs.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">🚀</div>
+                    <h3>Industry-Focused</h3>
+                    <p>Programs designed with real-world applications featuring latest technologies and industry best practices.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">👥</div>
+                    <h3>Expert-Led</h3>
+                    <p>Training delivered by industry professionals with extensive experience in their respective domains.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Domains Section -->
+    <section id="domains" class="domains">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Expertise Domains</h2>
+                <p>Comprehensive training across cutting-edge technology domains</p>
+            </div>
+            <div class="domains-grid">
+                <div class="domain-card">
+                    <div class="domain-icon">🤖</div>
+                    <h3>Robotics</h3>
+                    <p>From fundamentals to advanced robotics, including ROS, autonomous systems, and robot programming with industry-standard platforms.</p>
+                    <ul class="domain-features">
+                        <li>Industrial Robotics</li>
+                        <li>Mobile Robotics</li>
+                        <li>ROS & Automation</li>
+                        <li>Quadruped Robots (Unitree Go2)</li>
+                    </ul>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">💻</div>
+                    <h3>Embedded Systems</h3>
+                    <p>Complete embedded systems training covering microcontrollers, IoT, PCB design, and real-time operating systems.</p>
+                    <ul class="domain-features">
+                        <li>Microcontroller Programming</li>
+                        <li>RTOS & Firmware</li>
+                        <li>PCB Design & Manufacturing</li>
+                        <li>IoT & Wireless Systems</li>
+                    </ul>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">🧠</div>
+                    <h3>AI / ML / DL</h3>
+                    <p>Comprehensive artificial intelligence and machine learning programs from basics to advanced deep learning applications.</p>
+                    <ul class="domain-features">
+                        <li>Machine Learning Fundamentals</li>
+                        <li>Deep Learning & Neural Networks</li>
+                        <li>Computer Vision</li>
+                        <li>Natural Language Processing</li>
+                    </ul>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">🎬</div>
+                    <h3>AI Film Making</h3>
+                    <p>Revolutionary AI-powered film production training combining creative storytelling with cutting-edge AI tools.</p>
+                    <ul class="domain-features">
+                        <li>AI Video Generation</li>
+                        <li>Script Writing with AI</li>
+                        <li>AI-Powered Editing</li>
+                        <li>Generative AI for Media</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Training Programs</h2>
+                <p>Choose from our diverse range of specialized training programs</p>
+            </div>
+            
+            <!-- Program Category Tabs -->
+            <div class="program-tabs">
+                <button class="tab-btn active" data-tab="all">All Programs</button>
+                <button class="tab-btn" data-tab="robotics">Robotics</button>
+                <button class="tab-btn" data-tab="embedded">Embedded Systems</button>
+                <button class="tab-btn" data-tab="aiml">AI/ML</button>
+                <button class="tab-btn" data-tab="training">Professional Training</button>
+            </div>
+
+            <!-- Programs Grid -->
+            <div class="programs-grid">
+                <!-- Robotics Programs -->
+                <div class="program-card" data-category="robotics">
+                    <div class="program-badge">Featured</div>
+                    <div class="program-header">
+                        <div class="program-icon">🤖</div>
+                        <h3>Industry-Ready Robotics Training</h3>
+                    </div>
+                    <p class="program-description">Comprehensive robotics training featuring the Unitree Go2 quadruped robot, covering autonomous navigation, AI integration, and advanced robot control systems.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">3-5 Days / Customizable</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Intermediate to Advanced</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Students, Faculty, Professionals</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Key Topics:</h4>
+                        <ul>
+                            <li>ROS2 & Robot Operating Systems</li>
+                            <li>Quadruped Robot Programming</li>
+                            <li>Autonomous Navigation & SLAM</li>
+                            <li>Computer Vision for Robotics</li>
+                            <li>Robot Control & Kinematics</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="robotics">
+                    <div class="program-header">
+                        <div class="program-icon">🏭</div>
+                        <h3>Robotics Lab Setup & Training</h3>
+                    </div>
+                    <p class="program-description">Complete robotics laboratory setup with equipment, curriculum design, and comprehensive training for establishing state-of-the-art robotics facilities.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">Customized Project</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Institutional</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Colleges & Universities</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Includes:</h4>
+                        <ul>
+                            <li>Lab Infrastructure Planning</li>
+                            <li>Equipment Procurement Support</li>
+                            <li>Curriculum Development</li>
+                            <li>Faculty Training Programs</li>
+                            <li>Ongoing Technical Support</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="robotics aiml">
+                    <div class="program-header">
+                        <div class="program-icon">🔬</div>
+                        <h3>3-Day AI-ML-Robotics Workshop</h3>
+                    </div>
+                    <p class="program-description">Intensive hands-on workshop combining AI, Machine Learning, and Robotics with practical projects and real-world applications.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">3 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">All Levels</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Students & Professionals</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Workshop Outline:</h4>
+                        <ul>
+                            <li>Introduction to AI in Robotics</li>
+                            <li>ML Algorithms for Robot Control</li>
+                            <li>Computer Vision Applications</li>
+                            <li>Hands-on Robot Programming</li>
+                            <li>Final Project Development</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <!-- Embedded Systems Programs -->
+                <div class="program-card" data-category="embedded">
+                    <div class="program-header">
+                        <div class="program-icon">⚡</div>
+                        <h3>Embedded Systems Development Program</h3>
+                    </div>
+                    <p class="program-description">Complete embedded systems training covering microcontroller programming, RTOS, device drivers, and real-world embedded applications.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">5-10 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Beginner to Advanced</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Engineering Students & Graduates</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Curriculum:</h4>
+                        <ul>
+                            <li>Microcontroller Fundamentals (ARM, AVR)</li>
+                            <li>Real-Time Operating Systems (FreeRTOS)</li>
+                            <li>Peripheral Interfacing & Communication</li>
+                            <li>Embedded C/C++ Programming</li>
+                            <li>Project-Based Learning</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="embedded">
+                    <div class="program-header">
+                        <div class="program-icon">📡</div>
+                        <h3>IoT & Wireless Communication</h3>
+                    </div>
+                    <p class="program-description">Comprehensive IoT training covering sensor networks, wireless protocols, cloud integration, and building smart IoT applications.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">3-7 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Intermediate</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Students & Professionals</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Topics Covered:</h4>
+                        <ul>
+                            <li>IoT Architecture & Protocols</li>
+                            <li>Wireless Communication (WiFi, BLE, LoRa)</li>
+                            <li>Cloud Platforms (AWS IoT, Azure IoT)</li>
+                            <li>Sensor Integration & Data Analytics</li>
+                            <li>IoT Security Fundamentals</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="embedded">
+                    <div class="program-header">
+                        <div class="program-icon">🔌</div>
+                        <h3>PCB Design & Manufacturing</h3>
+                    </div>
+                    <p class="program-description">Complete PCB design workflow from schematic capture to manufacturing, using industry-standard tools and best practices.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">3-5 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Intermediate</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Electronics Engineers</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Training Content:</h4>
+                        <ul>
+                            <li>EDA Tools (KiCAD, Altium, Eagle)</li>
+                            <li>Schematic Design & Component Selection</li>
+                            <li>PCB Layout & Routing Techniques</li>
+                            <li>Signal Integrity & EMI/EMC</li>
+                            <li>Manufacturing & Assembly Process</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <!-- AI/ML Programs -->
+                <div class="program-card" data-category="aiml">
+                    <div class="program-badge">Popular</div>
+                    <div class="program-header">
+                        <div class="program-icon">🧠</div>
+                        <h3>AI Skill-Up Program</h3>
+                    </div>
+                    <p class="program-description">Comprehensive AI/ML program covering fundamentals to advanced topics with hands-on projects in deep learning, computer vision, and NLP.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">5-15 Days / Modular</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Beginner to Advanced</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">All Tech Enthusiasts</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Learning Path:</h4>
+                        <ul>
+                            <li>Python for Data Science & ML</li>
+                            <li>Machine Learning Algorithms</li>
+                            <li>Deep Learning & TensorFlow/PyTorch</li>
+                            <li>Computer Vision & Image Processing</li>
+                            <li>Natural Language Processing</li>
+                            <li>Deployment & MLOps</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="aiml">
+                    <div class="program-header">
+                        <div class="program-icon">🎬</div>
+                        <h3>AI Film Making Workshop</h3>
+                    </div>
+                    <p class="program-description">Revolutionary program teaching AI-powered content creation, video generation, and filmmaking using cutting-edge generative AI tools.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">3-5 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Beginner to Intermediate</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Content Creators & Students</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>What You'll Learn:</h4>
+                        <ul>
+                            <li>AI Video Generation Tools</li>
+                            <li>Script Writing with ChatGPT</li>
+                            <li>AI-Powered Video Editing</li>
+                            <li>Text-to-Video & Image-to-Video</li>
+                            <li>Voice Synthesis & Dubbing</li>
+                            <li>Complete Film Production Pipeline</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <!-- Training Programs -->
+                <div class="program-card" data-category="training">
+                    <div class="program-header">
+                        <div class="program-icon">🎓</div>
+                        <h3>Faculty Development Program (FDP)</h3>
+                    </div>
+                    <p class="program-description">Specialized training programs for faculty members to enhance their technical skills and teaching methodologies in emerging technologies.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">5-7 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Professional</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">College Faculty</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Program Features:</h4>
+                        <ul>
+                            <li>Advanced Technical Training</li>
+                            <li>Modern Teaching Methodologies</li>
+                            <li>Curriculum Development</li>
+                            <li>Research & Project Guidance</li>
+                            <li>Industry Collaboration Skills</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="training">
+                    <div class="program-header">
+                        <div class="program-icon">💼</div>
+                        <h3>TeachXcelerate</h3>
+                    </div>
+                    <p class="program-description">Comprehensive teacher training program focusing on modern educational technologies and innovative teaching approaches.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">Customizable</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Professional Development</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Educators & Trainers</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Focus Areas:</h4>
+                        <ul>
+                            <li>Technology Integration in Teaching</li>
+                            <li>Project-Based Learning</li>
+                            <li>Assessment & Evaluation Methods</li>
+                            <li>Student Engagement Strategies</li>
+                            <li>Educational Technology Tools</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="training">
+                    <div class="program-header">
+                        <div class="program-icon">🏆</div>
+                        <h3>Trainathon</h3>
+                    </div>
+                    <p class="program-description">Intensive hackathon-style training event combining learning, competition, and real-world problem-solving across multiple technology domains.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">2-3 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">All Levels</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Students & Young Professionals</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Event Structure:</h4>
+                        <ul>
+                            <li>Rapid Skill Development Sessions</li>
+                            <li>Team-Based Challenges</li>
+                            <li>Industry Mentor Guidance</li>
+                            <li>Project Presentations</li>
+                            <li>Certificates & Recognition</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="training aiml">
+                    <div class="program-badge">New</div>
+                    <div class="program-header">
+                        <div class="program-icon">🎯</div>
+                        <h3>AI-Robotics Trainer Capacity Building</h3>
+                    </div>
+                    <p class="program-description">Train-the-trainer program for creating AI and Robotics instructors who can deliver high-quality technical training in their institutions.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">7-10 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Professional</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Faculty & Industry Trainers</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Trainer Development:</h4>
+                        <ul>
+                            <li>Deep Technical Expertise</li>
+                            <li>Training Delivery Skills</li>
+                            <li>Curriculum Design Principles</li>
+                            <li>Hands-on Lab Setup</li>
+                            <li>Continuous Learning Support</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="training">
+                    <div class="program-header">
+                        <div class="program-icon">📚</div>
+                        <h3>Short Tech Programs</h3>
+                    </div>
+                    <p class="program-description">Focused short-duration programs covering specific technologies and skills for quick skill enhancement and certification.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">1-3 Days</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">All Levels</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Students & Professionals</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Available Modules:</h4>
+                        <ul>
+                            <li>Specific Technology Workshops</li>
+                            <li>Tool-Specific Training</li>
+                            <li>Certification Preparation</li>
+                            <li>Industry Trends & Updates</li>
+                            <li>Hands-on Skill Sessions</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+
+                <div class="program-card" data-category="training">
+                    <div class="program-header">
+                        <div class="program-icon">💡</div>
+                        <h3>Assured Placement Program</h3>
+                    </div>
+                    <p class="program-description">Comprehensive training program combining technical skills, soft skills, and placement assistance for guaranteed career outcomes.</p>
+                    <div class="program-details">
+                        <div class="detail-item">
+                            <span class="label">Duration:</span>
+                            <span class="value">3-6 Months</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Level:</span>
+                            <span class="value">Professional Training</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Target:</span>
+                            <span class="value">Final Year Students & Graduates</span>
+                        </div>
+                    </div>
+                    <div class="program-topics">
+                        <h4>Program Components:</h4>
+                        <ul>
+                            <li>Industry-Relevant Technical Training</li>
+                            <li>Soft Skills & Communication</li>
+                            <li>Interview Preparation</li>
+                            <li>Resume Building & Portfolio</li>
+                            <li>Placement Assistance</li>
+                            <li>Industry Connect & Networking</li>
+                        </ul>
+                    </div>
+                    <button class="btn-learn-more">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Partner With Us?</h2>
+                <p>What makes our programs stand out</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-number">01</div>
+                    <h3>Industry-Relevant Curriculum</h3>
+                    <p>Our programs are designed in collaboration with industry experts, ensuring students learn the most current and in-demand skills.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">02</div>
+                    <h3>Hands-On Learning</h3>
+                    <p>Emphasis on practical, project-based learning with real hardware, software, and industry-standard tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">03</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Training delivered by professionals with extensive industry experience and teaching expertise.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">04</div>
+                    <h3>Flexible Delivery</h3>
+                    <p>Programs can be customized in duration, content, and delivery mode to suit your institution's needs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">05</div>
+                    <h3>Comprehensive Support</h3>
+                    <p>From curriculum design to post-training support, we provide end-to-end assistance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">06</div>
+                    <h3>Certification</h3>
+                    <p>Participants receive industry-recognized certificates upon successful completion of programs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>Let's discuss how we can help transform your institution's technical training</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h3>Email Us</h3>
+                        <p>info@uniqueworldrobotics.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <h3>Call Us</h3>
+                        <p>080860 19911</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>6th Floor, Geo Centre, NH Bypass Road,<br>Chakkaraparambu, Vennala,<br>Kochi, Ernakulam, Kerala 682032</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Institution Name">
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="">Select Program Interest</option>
+                                <option value="robotics">Robotics Programs</option>
+                                <option value="embedded">Embedded Systems</option>
+                                <option value="aiml">AI/ML/DL</option>
+                                <option value="training">Training Programs</option>
+                                <option value="custom">Custom Program</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>UWR</h3>
+                    <p>Unique World Robotics</p>
+                    <p class="footer-desc">Empowering institutions with cutting-edge technology training programs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#domains">Domains</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#programs">Robotics</a></li>
+                        <li><a href="#programs">Embedded Systems</a></li>
+                        <li><a href="#programs">AI/ML/DL</a></li>
+                        <li><a href="#programs">Training</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                        <a href="#" class="social-icon">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Unique World Robotics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
